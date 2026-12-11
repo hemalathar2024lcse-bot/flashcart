@@ -1,0 +1,44 @@
+pipeline {
+  agent any
+  tools {
+    maven 'maven3'
+    jdk 'jdk21'
+  }
+  environment {
+    IMAGE = "YOUR_REAL_DOCKERHUB_USERNAME/flashcart"
+    TAG   = "${BUILD_NUMBER}"
+  }
+  stages {
+    stage('Checkout') {
+      steps {
+        git branch: 'main', url: 'https://github.com/hemalathar2024lcse-bot/flashcart.git'
+      }
+    }
+    stage('Maven Build (React)') {
+      steps {
+        bat 'mvn clean install'
+      }
+    }
+    stage('Docker Build') {
+      steps {
+        bat 'docker build -t %IMAGE%:%TAG% -t %IMAGE%:latest .'
+      }
+    }
+    stage('Push to DockerHub') {
+      steps {
+        withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
+                         usernameVariable: 'DH_USER', passwordVariable: 'DH_PASS')]) {
+          bat 'echo %DH_PASS%| docker login -u %DH_USER% --password-stdin'
+          bat 'docker push %IMAGE%:%TAG%'
+          bat 'docker push %IMAGE%:latest'
+        }
+      }
+    }
+    stage('Docker Run') {
+      steps {
+        bat 'docker rm -f flashcart || exit 0'
+        bat 'docker run -d --name flashcart -p 3000:80 %IMAGE%:latest'
+      }
+    }
+  }
+}
