@@ -25,7 +25,7 @@ pipeline {
       steps {
         // 'sonarqube' must match the server name in Manage Jenkins > System
         withSonarQubeEnv('sonarqube') {
-          bat 'mvn sonar:sonar -Dsonar.projectKey=flashcart -Dsonar.projectName=flashcart'
+          bat 'mvn org.sonarsource.scanner.maven:sonar-maven-plugin:sonar -Dsonar.projectKey=flashcart -Dsonar.projectName=flashcart -Dsonar.host.url=%SONAR_HOST_URL% -Dsonar.token=%SONAR_AUTH_TOKEN%'
         }
       }
     }
