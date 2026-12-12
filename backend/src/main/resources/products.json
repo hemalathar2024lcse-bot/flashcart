@@ -1,0 +1,1611 @@
+[
+  {
+    "id": "p1",
+    "name": "Satin Party Shirt",
+    "brand": "Urbanweave",
+    "category": "clothing",
+    "audience": "men",
+    "price": 1199,
+    "mrp": 2299,
+    "rating": 4.3,
+    "reviews": 2140,
+    "emoji": "👔",
+    "tint": "#E4E7FF",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p2",
+    "name": "Embroidered Kurta Set",
+    "brand": "Noor & Co",
+    "category": "clothing",
+    "audience": "men",
+    "price": 2499,
+    "mrp": 4999,
+    "rating": 4.5,
+    "reviews": 3120,
+    "emoji": "🥻",
+    "tint": "#FFE9C7",
+    "tags": [
+      "wedding",
+      "festival",
+      "party"
+    ],
+    "image": "/images/kurta2.jpg"
+  },
+  {
+    "id": "p3",
+    "name": "Formal Cotton Shirt",
+    "brand": "Kora",
+    "category": "clothing",
+    "audience": "men",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.2,
+    "reviews": 5210,
+    "emoji": "👔",
+    "tint": "#DDF3EA",
+    "tags": [
+      "office",
+      "college"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p4",
+    "name": "Oversized Graphic Tee",
+    "brand": "Streetloom",
+    "category": "clothing",
+    "audience": "men",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.1,
+    "reviews": 8840,
+    "emoji": "👕",
+    "tint": "#FFE0E6",
+    "tags": [
+      "college"
+    ],
+    "image": "/images/fashion.jpg"
+  },
+  {
+    "id": "p5",
+    "name": "Quick-dry Tech Tee",
+    "brand": "Stridewell",
+    "category": "clothing",
+    "audience": "men",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.4,
+    "reviews": 4310,
+    "emoji": "👕",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym",
+      "trek"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p6",
+    "name": "Bomber Jacket",
+    "brand": "Urbanweave",
+    "category": "clothing",
+    "audience": "men",
+    "price": 1999,
+    "mrp": 3999,
+    "rating": 4.3,
+    "reviews": 1760,
+    "emoji": "🧥",
+    "tint": "#E8E1FF",
+    "tags": [
+      "party",
+      "date",
+      "college"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p7",
+    "name": "Slim Fit Chinos",
+    "brand": "Kora",
+    "category": "clothing",
+    "audience": "men",
+    "price": 1099,
+    "mrp": 2199,
+    "rating": 4.2,
+    "reviews": 3900,
+    "emoji": "👖",
+    "tint": "#F3EBD8",
+    "tags": [
+      "office",
+      "college",
+      "date"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p8",
+    "name": "Dark Wash Denim",
+    "brand": "Streetloom",
+    "category": "clothing",
+    "audience": "men",
+    "price": 1399,
+    "mrp": 2799,
+    "rating": 4.4,
+    "reviews": 6120,
+    "emoji": "👖",
+    "tint": "#D6E4FF",
+    "tags": [
+      "party",
+      "college",
+      "date"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p9",
+    "name": "Linen Blend Blazer",
+    "brand": "Kora",
+    "category": "clothing",
+    "audience": "men",
+    "price": 2799,
+    "mrp": 5599,
+    "rating": 4.4,
+    "reviews": 980,
+    "emoji": "🧥",
+    "tint": "#E3E8EF",
+    "tags": [
+      "office",
+      "wedding"
+    ],
+    "image": "/images/jacket.jpg"
+  },
+  {
+    "id": "p10",
+    "name": "Sequin Party Dress",
+    "brand": "Lumière",
+    "category": "clothing",
+    "audience": "women",
+    "price": 1799,
+    "mrp": 3999,
+    "rating": 4.2,
+    "reviews": 2650,
+    "emoji": "👗",
+    "tint": "#FFD9F0",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/dress.jpg"
+  },
+  {
+    "id": "p11",
+    "name": "Anarkali Kurta Set",
+    "brand": "Noor & Co",
+    "category": "clothing",
+    "audience": "women",
+    "price": 1999,
+    "mrp": 4499,
+    "rating": 4.6,
+    "reviews": 4870,
+    "emoji": "🥻",
+    "tint": "#FFE3B8",
+    "tags": [
+      "wedding",
+      "festival",
+      "party"
+    ],
+    "image": "/images/fashion.jpg"
+  },
+  {
+    "id": "p12",
+    "name": "Floral Midi Dress",
+    "brand": "Lumière",
+    "category": "clothing",
+    "audience": "women",
+    "price": 1299,
+    "mrp": 2599,
+    "rating": 4.3,
+    "reviews": 3480,
+    "emoji": "👗",
+    "tint": "#FFDDE5",
+    "tags": [
+      "date",
+      "college"
+    ],
+    "image": "/images/dress.jpg"
+  },
+  {
+    "id": "p13",
+    "name": "Co-ord Blazer Set",
+    "brand": "Aria",
+    "category": "clothing",
+    "audience": "women",
+    "price": 2299,
+    "mrp": 4599,
+    "rating": 4.3,
+    "reviews": 1220,
+    "emoji": "🧥",
+    "tint": "#E0E7FF",
+    "tags": [
+      "office",
+      "party"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p14",
+    "name": "High-rise Mom Jeans",
+    "brand": "Streetloom",
+    "category": "clothing",
+    "audience": "women",
+    "price": 1199,
+    "mrp": 2399,
+    "rating": 4.4,
+    "reviews": 7230,
+    "emoji": "👖",
+    "tint": "#D6E4FF",
+    "tags": [
+      "college",
+      "party"
+    ],
+    "image": "/images/jeans.jpg"
+  },
+  {
+    "id": "p15",
+    "name": "Printed Cotton Kurti",
+    "brand": "Aria",
+    "category": "clothing",
+    "audience": "women",
+    "price": 599,
+    "mrp": 1299,
+    "rating": 4.2,
+    "reviews": 9120,
+    "emoji": "👚",
+    "tint": "#DDF3EA",
+    "tags": [
+      "college",
+      "office",
+      "festival"
+    ],
+    "image": "/images/dress2.jpg"
+  },
+  {
+    "id": "p16",
+    "name": "Sports Leggings",
+    "brand": "Stridewell",
+    "category": "clothing",
+    "audience": "women",
+    "price": 699,
+    "mrp": 1399,
+    "rating": 4.4,
+    "reviews": 5600,
+    "emoji": "🩳",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym",
+      "trek"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p17",
+    "name": "Kanchi Silk Saree",
+    "brand": "Noor & Co",
+    "category": "clothing",
+    "audience": "women",
+    "price": 3999,
+    "mrp": 8999,
+    "rating": 4.7,
+    "reviews": 2310,
+    "emoji": "🥻",
+    "tint": "#FFD9A8",
+    "tags": [
+      "wedding",
+      "festival"
+    ],
+    "image": "/images/saree.jpg"
+  },
+  {
+    "id": "p18",
+    "name": "Fleece Hoodie",
+    "brand": "Streetloom",
+    "category": "clothing",
+    "audience": "unisex",
+    "price": 999,
+    "mrp": 1999,
+    "rating": 4.4,
+    "reviews": 10400,
+    "emoji": "🧥",
+    "tint": "#E5E7EB",
+    "tags": [
+      "college",
+      "trek"
+    ],
+    "image": "/images/jacket.jpg"
+  },
+  {
+    "id": "p19",
+    "name": "Classic White Sneakers",
+    "brand": "Stridewell",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 1499,
+    "mrp": 2999,
+    "rating": 4.4,
+    "reviews": 12800,
+    "emoji": "👟",
+    "tint": "#EEF2FF",
+    "tags": [
+      "party",
+      "college",
+      "date"
+    ],
+    "image": "/images/shoe3.jpg"
+  },
+  {
+    "id": "p20",
+    "name": "Leather Loafers",
+    "brand": "Kora",
+    "category": "footwear",
+    "audience": "men",
+    "price": 1799,
+    "mrp": 3499,
+    "rating": 4.3,
+    "reviews": 2750,
+    "emoji": "👞",
+    "tint": "#F1E4D3",
+    "tags": [
+      "office",
+      "wedding",
+      "party"
+    ],
+    "image": "/images/shoe3.jpg"
+  },
+  {
+    "id": "p21",
+    "name": "Block Heels",
+    "brand": "Lumière",
+    "category": "footwear",
+    "audience": "women",
+    "price": 1399,
+    "mrp": 2799,
+    "rating": 4.2,
+    "reviews": 3340,
+    "emoji": "👠",
+    "tint": "#FFD6E7",
+    "tags": [
+      "party",
+      "wedding",
+      "date",
+      "office"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p22",
+    "name": "Kolhapuri Flats",
+    "brand": "Noor & Co",
+    "category": "footwear",
+    "audience": "women",
+    "price": 699,
+    "mrp": 1499,
+    "rating": 4.3,
+    "reviews": 4620,
+    "emoji": "🥿",
+    "tint": "#FFE9C7",
+    "tags": [
+      "festival",
+      "college",
+      "wedding"
+    ],
+    "image": "/images/shoe3.jpg"
+  },
+  {
+    "id": "p23",
+    "name": "Cushioned Running Shoes",
+    "brand": "Stridewell",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 2299,
+    "mrp": 4499,
+    "rating": 4.5,
+    "reviews": 9020,
+    "emoji": "👟",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/shoe2.jpg"
+  },
+  {
+    "id": "p24",
+    "name": "Grip Trekking Shoes",
+    "brand": "Ridgeline",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 2999,
+    "mrp": 5999,
+    "rating": 4.5,
+    "reviews": 3180,
+    "emoji": "🥾",
+    "tint": "#E3EFD6",
+    "tags": [
+      "trek"
+    ],
+    "image": "/images/shoe3.jpg"
+  },
+  {
+    "id": "p25",
+    "name": "Mojari Juttis",
+    "brand": "Noor & Co",
+    "category": "footwear",
+    "audience": "men",
+    "price": 999,
+    "mrp": 1999,
+    "rating": 4.2,
+    "reviews": 1980,
+    "emoji": "👞",
+    "tint": "#FFE3B8",
+    "tags": [
+      "wedding",
+      "festival"
+    ],
+    "image": "/images/shoe2.jpg"
+  },
+  {
+    "id": "p26",
+    "name": "Slider Sandals",
+    "brand": "Stridewell",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 399,
+    "mrp": 799,
+    "rating": 4,
+    "reviews": 15200,
+    "emoji": "🩴",
+    "tint": "#E5E7EB",
+    "tags": [
+      "gym",
+      "college"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p27",
+    "name": "Minimal Analog Watch",
+    "brand": "Tickwell",
+    "category": "accessories",
+    "audience": "unisex",
+    "price": 1599,
+    "mrp": 3199,
+    "rating": 4.3,
+    "reviews": 4210,
+    "emoji": "⌚",
+    "tint": "#E8E1FF",
+    "tags": [
+      "party",
+      "office",
+      "date",
+      "gift"
+    ],
+    "image": "/images/watch.jpg"
+  },
+  {
+    "id": "p28",
+    "name": "Polarised Sunglasses",
+    "brand": "Glarely",
+    "category": "accessories",
+    "audience": "unisex",
+    "price": 799,
+    "mrp": 1999,
+    "rating": 4.1,
+    "reviews": 6730,
+    "emoji": "🕶️",
+    "tint": "#FFF1B8",
+    "tags": [
+      "party",
+      "trek",
+      "date"
+    ],
+    "image": "/images/fashion.jpg"
+  },
+  {
+    "id": "p29",
+    "name": "Smart Fitness Band",
+    "brand": "Pulsio",
+    "category": "accessories",
+    "audience": "unisex",
+    "price": 1999,
+    "mrp": 3999,
+    "rating": 4.2,
+    "reviews": 18200,
+    "emoji": "⌚",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym",
+      "trek",
+      "gift"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p30",
+    "name": "Leather Belt",
+    "brand": "Kora",
+    "category": "accessories",
+    "audience": "men",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.2,
+    "reviews": 3850,
+    "emoji": "🪢",
+    "tint": "#F1E4D3",
+    "tags": [
+      "office",
+      "party",
+      "wedding"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p31",
+    "name": "Oxidised Jhumkas",
+    "brand": "Noor & Co",
+    "category": "accessories",
+    "audience": "women",
+    "price": 399,
+    "mrp": 899,
+    "rating": 4.4,
+    "reviews": 5120,
+    "emoji": "💎",
+    "tint": "#FFE3B8",
+    "tags": [
+      "festival",
+      "wedding",
+      "party"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p32",
+    "name": "Statement Earrings",
+    "brand": "Lumière",
+    "category": "accessories",
+    "audience": "women",
+    "price": 449,
+    "mrp": 999,
+    "rating": 4.1,
+    "reviews": 2290,
+    "emoji": "💎",
+    "tint": "#FFD6E7",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p33",
+    "name": "Charm Bracelet Set",
+    "brand": "Lumière",
+    "category": "accessories",
+    "audience": "women",
+    "price": 349,
+    "mrp": 799,
+    "rating": 4.2,
+    "reviews": 1760,
+    "emoji": "📿",
+    "tint": "#FFE0E6",
+    "tags": [
+      "party",
+      "date",
+      "gift"
+    ],
+    "image": "/images/jewellery3.jpg"
+  },
+  {
+    "id": "p34",
+    "name": "Sun Cap",
+    "brand": "Ridgeline",
+    "category": "accessories",
+    "audience": "unisex",
+    "price": 349,
+    "mrp": 699,
+    "rating": 4,
+    "reviews": 2430,
+    "emoji": "🧢",
+    "tint": "#E3EFD6",
+    "tags": [
+      "trek",
+      "gym"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p35",
+    "name": "Woody Eau de Parfum 50ml",
+    "brand": "Scentry",
+    "category": "beauty",
+    "audience": "men",
+    "price": 999,
+    "mrp": 1999,
+    "rating": 4.3,
+    "reviews": 4120,
+    "emoji": "🧴",
+    "tint": "#E4E7FF",
+    "tags": [
+      "party",
+      "date",
+      "gift"
+    ],
+    "image": "/images/perfume.jpg"
+  },
+  {
+    "id": "p36",
+    "name": "Floral Perfume 50ml",
+    "brand": "Scentry",
+    "category": "beauty",
+    "audience": "women",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.3,
+    "reviews": 3640,
+    "emoji": "🌸",
+    "tint": "#FFD9F0",
+    "tags": [
+      "party",
+      "date",
+      "gift"
+    ],
+    "image": "/images/perfume2.jpg"
+  },
+  {
+    "id": "p37",
+    "name": "Matte Lipstick Trio",
+    "brand": "Glowlab",
+    "category": "beauty",
+    "audience": "women",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.2,
+    "reviews": 6850,
+    "emoji": "💄",
+    "tint": "#FFD6E0",
+    "tags": [
+      "party",
+      "date",
+      "wedding"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p38",
+    "name": "Beard Grooming Kit",
+    "brand": "Kora",
+    "category": "beauty",
+    "audience": "men",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.3,
+    "reviews": 2870,
+    "emoji": "🧔",
+    "tint": "#F1E4D3",
+    "tags": [
+      "party",
+      "wedding",
+      "date"
+    ],
+    "image": "/images/beauty2.jpg"
+  },
+  {
+    "id": "p39",
+    "name": "Sunscreen SPF 50",
+    "brand": "Glowlab",
+    "category": "beauty",
+    "audience": "unisex",
+    "price": 399,
+    "mrp": 699,
+    "rating": 4.4,
+    "reviews": 9210,
+    "emoji": "🧴",
+    "tint": "#FFF1B8",
+    "tags": [
+      "trek",
+      "college"
+    ],
+    "image": "/images/beauty2.jpg"
+  },
+  {
+    "id": "p40",
+    "name": "Compact Makeup Kit",
+    "brand": "Glowlab",
+    "category": "beauty",
+    "audience": "women",
+    "price": 799,
+    "mrp": 1599,
+    "rating": 4.1,
+    "reviews": 3320,
+    "emoji": "💋",
+    "tint": "#FFE0E6",
+    "tags": [
+      "party",
+      "wedding"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p41",
+    "name": "Mini Sling Bag",
+    "brand": "Aria",
+    "category": "bags",
+    "audience": "women",
+    "price": 699,
+    "mrp": 1499,
+    "rating": 4.2,
+    "reviews": 2980,
+    "emoji": "👛",
+    "tint": "#FFD9F0",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/bag.jpg"
+  },
+  {
+    "id": "p42",
+    "name": "Laptop Backpack 25L",
+    "brand": "Packwise",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 1299,
+    "mrp": 2599,
+    "rating": 4.4,
+    "reviews": 14300,
+    "emoji": "🎒",
+    "tint": "#DDE5F2",
+    "tags": [
+      "college",
+      "office"
+    ],
+    "image": "/images/bag2.jpg"
+  },
+  {
+    "id": "p43",
+    "name": "Trekking Rucksack 40L",
+    "brand": "Ridgeline",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 2499,
+    "mrp": 4999,
+    "rating": 4.5,
+    "reviews": 3920,
+    "emoji": "🎒",
+    "tint": "#E3EFD6",
+    "tags": [
+      "trek"
+    ],
+    "image": "/images/bag2.jpg"
+  },
+  {
+    "id": "p44",
+    "name": "Beaded Clutch",
+    "brand": "Noor & Co",
+    "category": "bags",
+    "audience": "women",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.2,
+    "reviews": 1540,
+    "emoji": "👝",
+    "tint": "#FFE3B8",
+    "tags": [
+      "wedding",
+      "party",
+      "festival"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p45",
+    "name": "Crossbody Sling",
+    "brand": "Packwise",
+    "category": "bags",
+    "audience": "men",
+    "price": 799,
+    "mrp": 1599,
+    "rating": 4.1,
+    "reviews": 2760,
+    "emoji": "👜",
+    "tint": "#E5E7EB",
+    "tags": [
+      "party",
+      "college",
+      "date"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p46",
+    "name": "Gym Duffel",
+    "brand": "Stridewell",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.3,
+    "reviews": 4180,
+    "emoji": "👜",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/bag2.jpg"
+  },
+  {
+    "id": "p47",
+    "name": "Structured Office Tote",
+    "brand": "Aria",
+    "category": "bags",
+    "audience": "women",
+    "price": 1499,
+    "mrp": 2999,
+    "rating": 4.3,
+    "reviews": 1830,
+    "emoji": "👜",
+    "tint": "#E0E7FF",
+    "tags": [
+      "office"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p48",
+    "name": "Leather Messenger",
+    "brand": "Kora",
+    "category": "bags",
+    "audience": "men",
+    "price": 1699,
+    "mrp": 3399,
+    "rating": 4.3,
+    "reviews": 1420,
+    "emoji": "💼",
+    "tint": "#F1E4D3",
+    "tags": [
+      "office"
+    ],
+    "image": "/images/bag2.jpg"
+  },
+  {
+    "id": "p49",
+    "name": "Bluetooth Earbuds",
+    "brand": "Boomio",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 1299,
+    "mrp": 2999,
+    "rating": 4.2,
+    "reviews": 38200,
+    "emoji": "🎧",
+    "tint": "#E8E1FF",
+    "tags": [
+      "college",
+      "gym",
+      "gift"
+    ],
+    "image": "/images/earbuds2.jpg"
+  },
+  {
+    "id": "p50",
+    "name": "Portable Party Speaker",
+    "brand": "Boomio",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 1799,
+    "mrp": 3499,
+    "rating": 4.3,
+    "reviews": 12600,
+    "emoji": "🔊",
+    "tint": "#FFE0E6",
+    "tags": [
+      "party",
+      "trek",
+      "gift"
+    ],
+    "image": "/images/speaker2.jpg"
+  },
+  {
+    "id": "p51",
+    "name": "10000mAh Power Bank",
+    "brand": "Voltix",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 999,
+    "mrp": 1799,
+    "rating": 4.3,
+    "reviews": 22100,
+    "emoji": "🔋",
+    "tint": "#FFF1B8",
+    "tags": [
+      "trek",
+      "college"
+    ],
+    "image": "/images/electronics.jpg"
+  },
+  {
+    "id": "p52",
+    "name": "Instant Photo Camera",
+    "brand": "Snapo",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 4499,
+    "mrp": 6999,
+    "rating": 4.1,
+    "reviews": 2210,
+    "emoji": "📷",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gift",
+      "party"
+    ],
+    "image": "/images/camera2.jpg"
+  },
+  {
+    "id": "p53",
+    "name": "Wireless Mouse",
+    "brand": "Voltix",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 599,
+    "mrp": 1299,
+    "rating": 4.2,
+    "reviews": 9300,
+    "emoji": "🖱️",
+    "tint": "#E5E7EB",
+    "tags": [
+      "college",
+      "office"
+    ],
+    "image": "/images/camera2.jpg"
+  },
+  {
+    "id": "p54",
+    "name": "Neckband Earphones",
+    "brand": "Boomio",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.1,
+    "reviews": 17800,
+    "emoji": "🎧",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/electronics.jpg"
+  },
+  {
+    "id": "p55",
+    "name": "Anti-slip Yoga Mat",
+    "brand": "Stridewell",
+    "category": "sports",
+    "audience": "unisex",
+    "price": 599,
+    "mrp": 1299,
+    "rating": 4.3,
+    "reviews": 6900,
+    "emoji": "🧘",
+    "tint": "#DDF3EA",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/fitness2.jpg"
+  },
+  {
+    "id": "p56",
+    "name": "Resistance Bands Set",
+    "brand": "Stridewell",
+    "category": "sports",
+    "audience": "unisex",
+    "price": 449,
+    "mrp": 999,
+    "rating": 4.2,
+    "reviews": 5420,
+    "emoji": "💪",
+    "tint": "#FFE0E6",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/sports.jpg"
+  },
+  {
+    "id": "p57",
+    "name": "Insulated Bottle 1L",
+    "brand": "Ridgeline",
+    "category": "sports",
+    "audience": "unisex",
+    "price": 349,
+    "mrp": 699,
+    "rating": 4.4,
+    "reviews": 12100,
+    "emoji": "🧴",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym",
+      "trek",
+      "college"
+    ],
+    "image": "/images/fitness2.jpg"
+  },
+  {
+    "id": "p58",
+    "name": "Skater Dress",
+    "brand": "Aria",
+    "category": "clothing",
+    "audience": "women",
+    "price": 799,
+    "mrp": 1599,
+    "rating": 4.1,
+    "reviews": 5230,
+    "emoji": "👗",
+    "tint": "#FFDDE5",
+    "tags": [
+      "party",
+      "date",
+      "college"
+    ],
+    "image": "/images/dress3.jpg"
+  },
+  {
+    "id": "p59",
+    "name": "Satin Slip Skirt",
+    "brand": "Lumière",
+    "category": "clothing",
+    "audience": "women",
+    "price": 699,
+    "mrp": 1399,
+    "rating": 4.2,
+    "reviews": 2870,
+    "emoji": "👗",
+    "tint": "#FFD9F0",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/dress3.jpg"
+  },
+  {
+    "id": "p60",
+    "name": "Pencil Skirt",
+    "brand": "Aria",
+    "category": "clothing",
+    "audience": "women",
+    "price": 699,
+    "mrp": 1399,
+    "rating": 4.1,
+    "reviews": 1980,
+    "emoji": "👗",
+    "tint": "#E0E7FF",
+    "tags": [
+      "office"
+    ],
+    "image": "/images/dress3.jpg"
+  },
+  {
+    "id": "p61",
+    "name": "Printed Resort Shirt",
+    "brand": "Urbanweave",
+    "category": "clothing",
+    "audience": "men",
+    "price": 699,
+    "mrp": 1399,
+    "rating": 4.2,
+    "reviews": 4410,
+    "emoji": "👔",
+    "tint": "#E4E7FF",
+    "tags": [
+      "party",
+      "date",
+      "college"
+    ],
+    "image": "/images/fashion.jpg"
+  },
+  {
+    "id": "p62",
+    "name": "Formal Trousers",
+    "brand": "Kora",
+    "category": "clothing",
+    "audience": "men",
+    "price": 799,
+    "mrp": 1599,
+    "rating": 4.2,
+    "reviews": 6320,
+    "emoji": "👖",
+    "tint": "#E3E8EF",
+    "tags": [
+      "office"
+    ],
+    "image": "/images/jeans.jpg"
+  },
+  {
+    "id": "p63",
+    "name": "Quick-dry Shorts",
+    "brand": "Stridewell",
+    "category": "clothing",
+    "audience": "unisex",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.2,
+    "reviews": 5170,
+    "emoji": "🩳",
+    "tint": "#D9F1FF",
+    "tags": [
+      "trek",
+      "gym"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p64",
+    "name": "Gym Shorts",
+    "brand": "Stridewell",
+    "category": "clothing",
+    "audience": "men",
+    "price": 449,
+    "mrp": 899,
+    "rating": 4.2,
+    "reviews": 6140,
+    "emoji": "🩳",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p65",
+    "name": "Sports Bra",
+    "brand": "Stridewell",
+    "category": "clothing",
+    "audience": "women",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.3,
+    "reviews": 7210,
+    "emoji": "🩱",
+    "tint": "#FFE0E6",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/clothing.jpg"
+  },
+  {
+    "id": "p66",
+    "name": "Strappy Flat Sandals",
+    "brand": "Lumière",
+    "category": "footwear",
+    "audience": "women",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.1,
+    "reviews": 3260,
+    "emoji": "👡",
+    "tint": "#FFD6E7",
+    "tags": [
+      "party",
+      "date",
+      "wedding",
+      "festival"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p67",
+    "name": "Canvas Sneakers",
+    "brand": "Stridewell",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 799,
+    "mrp": 1599,
+    "rating": 4.2,
+    "reviews": 14100,
+    "emoji": "👟",
+    "tint": "#EEF2FF",
+    "tags": [
+      "party",
+      "college",
+      "date"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p68",
+    "name": "Casual Slip-ons",
+    "brand": "Kora",
+    "category": "footwear",
+    "audience": "men",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.1,
+    "reviews": 2890,
+    "emoji": "👞",
+    "tint": "#F1E4D3",
+    "tags": [
+      "party",
+      "college",
+      "office"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p69",
+    "name": "Formal Lace-ups",
+    "brand": "Kora",
+    "category": "footwear",
+    "audience": "men",
+    "price": 999,
+    "mrp": 1999,
+    "rating": 4.2,
+    "reviews": 3720,
+    "emoji": "👞",
+    "tint": "#F1E4D3",
+    "tags": [
+      "office",
+      "wedding"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p70",
+    "name": "Ballet Flats",
+    "brand": "Aria",
+    "category": "footwear",
+    "audience": "women",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.2,
+    "reviews": 4410,
+    "emoji": "🥿",
+    "tint": "#FFE0E6",
+    "tags": [
+      "office",
+      "college",
+      "date"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p71",
+    "name": "Trail Walking Shoes",
+    "brand": "Ridgeline",
+    "category": "footwear",
+    "audience": "unisex",
+    "price": 1599,
+    "mrp": 3199,
+    "rating": 4.3,
+    "reviews": 5640,
+    "emoji": "🥾",
+    "tint": "#E3EFD6",
+    "tags": [
+      "trek",
+      "gym"
+    ],
+    "image": "/images/footwear.jpg"
+  },
+  {
+    "id": "p72",
+    "name": "Metal Link Bracelet",
+    "brand": "Tickwell",
+    "category": "accessories",
+    "audience": "men",
+    "price": 349,
+    "mrp": 799,
+    "rating": 4.1,
+    "reviews": 1650,
+    "emoji": "📿",
+    "tint": "#E5E7EB",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p73",
+    "name": "Chain Pendant",
+    "brand": "Tickwell",
+    "category": "accessories",
+    "audience": "men",
+    "price": 399,
+    "mrp": 899,
+    "rating": 4.1,
+    "reviews": 1320,
+    "emoji": "📿",
+    "tint": "#E8E1FF",
+    "tags": [
+      "party",
+      "date",
+      "wedding"
+    ],
+    "image": "/images/beauty.jpg"
+  },
+  {
+    "id": "p74",
+    "name": "Body Mist",
+    "brand": "Scentry",
+    "category": "beauty",
+    "audience": "unisex",
+    "price": 299,
+    "mrp": 599,
+    "rating": 4.1,
+    "reviews": 8800,
+    "emoji": "🌬️",
+    "tint": "#E4E7FF",
+    "tags": [
+      "party",
+      "date",
+      "wedding",
+      "gift"
+    ],
+    "image": "/images/perfume.jpg"
+  },
+  {
+    "id": "p75",
+    "name": "Faux Leather Mini Bag",
+    "brand": "Aria",
+    "category": "bags",
+    "audience": "women",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.1,
+    "reviews": 3120,
+    "emoji": "👛",
+    "tint": "#FFD9F0",
+    "tags": [
+      "party",
+      "date"
+    ],
+    "image": "/images/bag.jpg"
+  },
+  {
+    "id": "p76",
+    "name": "Mini Pouch Sling",
+    "brand": "Packwise",
+    "category": "bags",
+    "audience": "men",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4,
+    "reviews": 2140,
+    "emoji": "👜",
+    "tint": "#E5E7EB",
+    "tags": [
+      "party",
+      "date",
+      "college"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p77",
+    "name": "Daypack 20L",
+    "brand": "Ridgeline",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.3,
+    "reviews": 6120,
+    "emoji": "🎒",
+    "tint": "#E3EFD6",
+    "tags": [
+      "trek",
+      "college"
+    ],
+    "image": "/images/bag2.jpg"
+  },
+  {
+    "id": "p78",
+    "name": "Slim Laptop Sleeve Bag",
+    "brand": "Packwise",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 699,
+    "mrp": 1399,
+    "rating": 4.1,
+    "reviews": 5320,
+    "emoji": "💼",
+    "tint": "#DDE5F2",
+    "tags": [
+      "office",
+      "college"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p79",
+    "name": "Basic Gym Tote",
+    "brand": "Stridewell",
+    "category": "bags",
+    "audience": "unisex",
+    "price": 599,
+    "mrp": 1199,
+    "rating": 4.1,
+    "reviews": 2870,
+    "emoji": "👜",
+    "tint": "#D9F1FF",
+    "tags": [
+      "gym"
+    ],
+    "image": "/images/bag3.jpg"
+  },
+  {
+    "id": "p80",
+    "name": "Trail Headlamp",
+    "brand": "Voltix",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 399,
+    "mrp": 899,
+    "rating": 4.2,
+    "reviews": 4210,
+    "emoji": "🔦",
+    "tint": "#FFF1B8",
+    "tags": [
+      "trek"
+    ],
+    "image": "/images/home-decor.jpg"
+  },
+  {
+    "id": "p81",
+    "name": "Wired Earphones",
+    "brand": "Boomio",
+    "category": "electronics",
+    "audience": "unisex",
+    "price": 299,
+    "mrp": 599,
+    "rating": 4,
+    "reviews": 29100,
+    "emoji": "🎧",
+    "tint": "#E8E1FF",
+    "tags": [
+      "college",
+      "gym"
+    ],
+    "image": "/images/earbuds2.jpg"
+  },
+  {
+    "id": "p82",
+    "name": "Scented Candle Set",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 499,
+    "mrp": 999,
+    "rating": 4.3,
+    "reviews": 3100,
+    "emoji": "🕯️",
+    "tint": "#FFF1B8",
+    "tags": [
+      "home",
+      "gift",
+      "date",
+      "festival"
+    ],
+    "image": "/images/home-decor.jpg"
+  },
+  {
+    "id": "p83",
+    "name": "LED Fairy Lights 10m",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 299,
+    "mrp": 699,
+    "rating": 4.2,
+    "reviews": 25300,
+    "emoji": "✨",
+    "tint": "#FFE9C7",
+    "tags": [
+      "home",
+      "party",
+      "festival"
+    ],
+    "image": "/images/lamp2.jpg"
+  },
+  {
+    "id": "p84",
+    "name": "Cushion Cover Pack of 5",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 399,
+    "mrp": 899,
+    "rating": 4.1,
+    "reviews": 8700,
+    "emoji": "🛋️",
+    "tint": "#DDF3EA",
+    "tags": [
+      "home"
+    ],
+    "image": "/images/home-decor.jpg"
+  },
+  {
+    "id": "p85",
+    "name": "Wooden Table Lamp",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 899,
+    "mrp": 1799,
+    "rating": 4.3,
+    "reviews": 2410,
+    "emoji": "💡",
+    "tint": "#F1E4D3",
+    "tags": [
+      "home",
+      "gift"
+    ],
+    "image": "/images/lamp2.jpg"
+  },
+  {
+    "id": "p86",
+    "name": "Brass Diya Set",
+    "brand": "Noor & Co",
+    "category": "home",
+    "audience": "unisex",
+    "price": 349,
+    "mrp": 799,
+    "rating": 4.5,
+    "reviews": 4350,
+    "emoji": "🪔",
+    "tint": "#FFE3B8",
+    "tags": [
+      "festival",
+      "home",
+      "gift"
+    ],
+    "image": "/images/home.jpg"
+  },
+  {
+    "id": "p87",
+    "name": "Framed Photo Collage",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 349,
+    "mrp": 699,
+    "rating": 4.2,
+    "reviews": 1990,
+    "emoji": "🖼️",
+    "tint": "#E4E7FF",
+    "tags": [
+      "gift",
+      "home"
+    ],
+    "image": "/images/home.jpg"
+  },
+  {
+    "id": "p88",
+    "name": "Ceramic Dinner Set",
+    "brand": "Hearthly",
+    "category": "home",
+    "audience": "unisex",
+    "price": 1999,
+    "mrp": 3999,
+    "rating": 4.4,
+    "reviews": 1760,
+    "emoji": "🍽️",
+    "tint": "#E8F0F8",
+    "tags": [
+      "home",
+      "gift"
+    ],
+    "image": "/images/home.jpg"
+  }
+]

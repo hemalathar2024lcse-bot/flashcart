@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Category, Product, Scenario } from './types';
-import { CATEGORY_LABELS, products } from './data/products';
+import { CATEGORY_LABELS } from './data/products';
+import { getProducts } from './lib/api';
 import { parseScenario } from './lib/parsePrompt';
 import { buildBundle } from './lib/recommend';
 import { useCart } from './hooks/useCart';
@@ -27,9 +28,36 @@ export default function App() {
   const [favorites, setFavorites] = useState<Set<string>>(() => new Set());
   const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [toast, setToast] = useState('');
+  const [products, setProducts] = useState<Product[]>([]);
+  const [productsLoading, setProductsLoading] = useState(true);
+  const [productsError, setProductsError] = useState<string | null>(null);
+  const [productsRequest, setProductsRequest] = useState(0);
   const toastTimer = useRef<number | undefined>(undefined);
 
-  const bundle = useMemo(() => (scenario ? buildBundle(scenario) : null), [scenario]);
+  useEffect(() => {
+    const controller = new AbortController();
+    setProductsLoading(true);
+    setProductsError(null);
+    getProducts(controller.signal)
+      .then(setProducts)
+      .catch((error: unknown) => {
+        if (!controller.signal.aborted) {
+          setProductsError(
+            error instanceof Error ? error.message : 'An unexpected error occurred.'
+          );
+        }
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setProductsLoading(false);
+      });
+
+    return () => controller.abort();
+  }, [productsRequest]);
+
+  const bundle = useMemo(
+    () => (scenario && products.length ? buildBundle(scenario, products) : null),
+    [scenario, products]
+  );
   // Remount BundleView whenever the plan changes so swaps reset.
   const bundleKey = scenario
     ? `${scenario.budget}-${scenario.occasion}-${scenario.audience}`
@@ -47,7 +75,7 @@ export default function App() {
     if (sort === 'high') list.sort((a, b) => b.price - a.price);
     if (sort === 'rating') list.sort((a, b) => b.rating - a.rating);
     return list;
-  }, [query, category, sort, favoritesOnly, favorites]);
+  }, [products, query, category, sort, favoritesOnly, favorites]);
 
   useEffect(() => () => window.clearTimeout(toastTimer.current), []);
 
@@ -177,7 +205,16 @@ export default function App() {
             </p>
           </div>
 
-          {catalogue.length ? (
+          {productsLoading ? (
+            <p className="muted" role="status">Loading products from the backend…</p>
+          ) : productsError ? (
+            <div role="alert">
+              <p className="muted">Could not load products: {productsError}</p>
+              <button className="btn btn--ghost" onClick={() => setProductsRequest((n) => n + 1)}>
+                Retry
+              </button>
+            </div>
+          ) : catalogue.length ? (
             <div className="grid">
               {catalogue.map((p) => (
                 <ProductCard
@@ -201,7 +238,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        <p>FlashCart · frontend prototype with mock data</p>
+        <p>FlashCart · connected to the Spring Boot product API</p>
       </footer>
 
       <CartDrawer

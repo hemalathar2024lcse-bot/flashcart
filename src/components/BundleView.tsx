@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import type { Bundle, BundleLine, Product } from '../types';
 import { OCCASIONS } from '../lib/occasions';
-import { findProduct } from '../lib/recommend';
 import { discountPct, formatINR } from '../lib/format';
 import ProductCard from './ProductCard';
 
@@ -26,6 +25,8 @@ export default function BundleView({
   const [picks, setPicks] = useState<Record<string, string | null>>(() =>
     Object.fromEntries(lines.map((l) => [l.slot.key, l.pickId]))
   );
+  const findProduct = (id: string | null) =>
+    id ? lines.flatMap((line) => line.options).find((product) => product.id === id) ?? null : null;
 
   const picked = useMemo(
     () =>

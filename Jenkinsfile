@@ -5,7 +5,7 @@ pipeline {
     jdk 'jdk21'
   }
   environment {
-    IMAGE = "YOUR_REAL_DOCKERHUB_USERNAME/flashcart"
+    IMAGE = "hema7002/flashcart"
     TAG   = "${BUILD_NUMBER}"
   }
   stages {
@@ -14,7 +14,7 @@ pipeline {
         git branch: 'main', url: 'https://github.com/hemalathar2024lcse-bot/flashcart.git'
       }
     }
-    stage('Maven Build (React)') {
+    stage('Maven Build (Frontend + Spring Boot)') {
       steps {
         bat 'mvn clean install'
       }

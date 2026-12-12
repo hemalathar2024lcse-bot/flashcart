@@ -1,4 +1,3 @@
-import { products } from '../data/products';
 import type { AudiencePref, Bundle, BundleLine, OccasionKey, Product, Scenario, Slot } from '../types';
 import { OCCASIONS } from './occasions';
 
@@ -14,7 +13,7 @@ function score(p: Product, occasion: OccasionKey, target: number): number {
   return tagHit + p.rating * 0.5 + discount(p) * 2 + closeness * 1.5;
 }
 
-export function buildBundle(sc: Scenario): Bundle | null {
+export function buildBundle(sc: Scenario, products: Product[]): Bundle | null {
   if (!sc.budget || !sc.occasion) return null;
   const { budget, occasion } = sc;
   const slots = OCCASIONS[occasion].slots;
@@ -103,5 +102,3 @@ export function buildBundle(sc: Scenario): Bundle | null {
 
   return { budget, occasion, audience: aud, lines, extras };
 }
-
-export const findProduct = (id: string | null) => products.find((p) => p.id === id) ?? null;
