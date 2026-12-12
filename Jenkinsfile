@@ -5,6 +5,7 @@ pipeline {
     jdk 'jdk21'
   }
   environment {
+    DOCKER_HOST = 'npipe:////./pipe/dockerDesktopLinuxEngine'
     IMAGE = "hema7002/flashcart"
     TAG   = "${BUILD_NUMBER}"
   }
