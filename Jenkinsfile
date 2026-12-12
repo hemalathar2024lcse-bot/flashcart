@@ -30,8 +30,8 @@ pipeline {
         withCredentials([usernamePassword(credentialsId: 'dockerhub-creds',
                          usernameVariable: 'DH_USER', passwordVariable: 'DH_PASS')]) {
           bat 'echo %DH_PASS%| docker login -u %DH_USER% --password-stdin'
-          bat 'docker push %IMAGE%:%TAG%'
-          bat 'docker push %IMAGE%:latest'
+          retry(3) { bat 'docker push %IMAGE%:%TAG%' }
+          retry(3) { bat 'docker push %IMAGE%:latest' }
         }
       }
     }
