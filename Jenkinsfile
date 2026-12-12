@@ -6,7 +6,7 @@ pipeline {
   }
   environment {
     DOCKER_HOST = 'npipe:////./pipe/dockerDesktopLinuxEngine'
-    IMAGE = "hema7002/flashcart"
+    IMAGE = "hemalatha7002/flashcart"
     TAG   = "${BUILD_NUMBER}"
   }
   stages {
