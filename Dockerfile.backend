@@ -1,0 +1,7 @@
+# Runs the Spring Boot jar that "mvn clean install" already built in Jenkins.
+# Place this file in the project root (next to the frontend Dockerfile).
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY backend/target/*.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "app.jar"]

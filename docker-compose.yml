@@ -1,0 +1,47 @@
+services:
+  db:
+    image: mysql:8.0
+    container_name: flashcart-db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: flashcart
+      MYSQL_USER: flashcart
+      MYSQL_PASSWORD: ${DB_PASSWORD:-flashcart123}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${DB_ROOT_PASSWORD:-rootpass}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    image: hemalatha7002/flashcart-backend:latest
+    container_name: flashcart-backend
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: "jdbc:mysql://db:3306/flashcart?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC"
+      SPRING_DATASOURCE_USERNAME: flashcart
+      SPRING_DATASOURCE_PASSWORD: ${DB_PASSWORD:-flashcart123}
+
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hemalatha7002/flashcart:latest
+    container_name: flashcart
+    restart: unless-stopped
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+
+volumes:
+  mysql_data:

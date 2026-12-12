@@ -1,0 +1,24 @@
+# Run once, separately from the app:
+#   docker compose -f docker-compose.sonarqube.yml up -d
+# Then open http://localhost:9000
+services:
+  sonarqube:
+    image: sonarqube:community
+    container_name: sonarqube
+    restart: unless-stopped
+    ports:
+      - "9000:9000"
+    environment:
+      # Avoids the vm.max_map_count requirement on Docker Desktop (WSL2)
+      SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: "true"
+      # Lets the Jenkins webhook reach a local address
+      SONAR_VALIDATEWEBHOOKS: "false"
+    volumes:
+      - sonarqube_data:/opt/sonarqube/data
+      - sonarqube_extensions:/opt/sonarqube/extensions
+      - sonarqube_logs:/opt/sonarqube/logs
+
+volumes:
+  sonarqube_data:
+  sonarqube_extensions:
+  sonarqube_logs:

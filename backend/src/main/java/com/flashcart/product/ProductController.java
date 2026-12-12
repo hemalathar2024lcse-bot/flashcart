@@ -8,14 +8,14 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 @RequestMapping("/api/products")
 public class ProductController {
-    private final ProductCatalog catalog;
+    private final ProductRepository repository;
 
-    public ProductController(ProductCatalog catalog) {
-        this.catalog = catalog;
+    public ProductController(ProductRepository repository) {
+        this.repository = repository;
     }
 
     @GetMapping
     public List<Product> getProducts() {
-        return catalog.findAll();
+        return repository.findAllByOrderByDisplayOrderAsc();
     }
 }
